@@ -1,0 +1,46 @@
+.info-section {
+    padding: 1rem;
+}
+
+.info-head h2 {
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: var(--clr-text);
+    border-top: 1.5px solid rgba(129, 129, 129, 0.573);
+    padding: 1.5rem 0 1rem;
+}
+
+.info-card {
+    background: var(--clr-surface);
+    border: 1px solid var(--clr-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    padding-left: 2rem;
+    /* margin-top: var(--space-2); */
+
+}
+
+.info-row {
+    min-height: 5.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem 0 0;
+    border-bottom: 1px solid var(--clr-border);
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    color: var(--clr-text-secondary);
+    font-size: 1.3rem;
+}
+
+.info-value {
+    color: var(--clr-text);
+    font-size: 1.3rem;
+    font-weight: 600;
+    text-align: right;
+}

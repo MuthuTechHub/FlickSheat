@@ -1,0 +1,153 @@
+.theater-cnt {
+    flex-grow: 1;
+
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+
+
+}
+
+.theater-card {
+    display: flex;
+    flex-direction: column;
+    /* gap: 1rem; */
+    width: 100%;
+    min-height: 10rem;
+    background-color: rgba(50, 48, 48, 0.458);
+    border: 1px solid rgba(133, 130, 130, 0.21);
+    border-radius: var(--radius-lg);
+    margin-bottom: 1.5rem;
+    cursor: pointer;
+
+}
+
+.theater-card:nth-last-child(1) {
+    margin-bottom: 9.5rem;
+
+}
+
+.theater-card .header {
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+    padding: 1rem;
+    /* padding: 1.5rem 1.5rem 1rem 1.5rem; */
+
+}
+
+.theater-card .header h1 {
+    color: var(--clr-text);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.theater-card .header p {
+    color: var(--clr-text-secondary);
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+
+}
+
+.theater-card .header .info {
+    margin-top: .8rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.theater-card .header .info span {
+    letter-spacing: 1.5px;
+    background-color: rgba(50, 48, 48, 0.458);
+    border: 1px solid rgba(133, 130, 130, 0.21);
+    border-radius: var(--radius-lg);
+    padding: 4px 10px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: rgb(229, 228, 228);
+
+}
+
+/* ------------midele----------- */
+
+.time {
+    padding: 1rem;
+    border-top: 1px solid rgba(133, 130, 130, 0.21);
+    border-bottom: 1px solid rgba(133, 130, 130, 0.21);
+
+
+}
+
+.time p {
+    font-size: 1.2rem;
+    color: var(--clr-text-secondary);
+    letter-spacing: 1px;
+}
+
+
+.time-slote {
+    margin-top: 1.3rem;
+    padding-bottom: .1rem;
+    display: flex;
+    gap: 1rem;
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.time-btn {
+
+    background-color: rgba(50, 48, 48, 0.458);
+    border: 1px solid rgba(133, 130, 130, 0.21);
+    border-radius: var(--radius-lg);
+    padding: 5px 9px;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    font-weight: 500;
+    color: rgb(229, 228, 228);
+}
+
+
+/* price */
+.price-cnt {
+    display: flex;
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+
+}
+
+.price-tag {
+    background-color: rgba(50, 48, 48, 0.458);
+    border: 1px solid rgba(133, 130, 130, 0.21);
+    border-radius: var(--radius-lg);
+    padding: .8rem 1rem;
+    text-align: center;
+
+}
+
+.price-cnt p {
+    color: var(--clr-text-secondary);
+    font-size: 1rem;
+    letter-spacing: 1px;
+
+}
+
+.price-cnt h1 {
+    color: var(--clr-text);
+    font-weight: 600;
+    margin-top: .5rem;
+    letter-spacing: 1px;
+}
+
+/* selected */
+
+.selected-theater {
+    background-color: rgba(117, 27, 54, 0.212);
+    border: 1px solid rgba(216, 23, 23, 0.096);
+}
+
+.selected-time {
+    background-color: #df3d6063;
+    border: 1px solid rgba(196, 7, 7, 0.644);
+}

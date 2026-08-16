@@ -1,0 +1,12 @@
+@import url("./hero.css");
+@import url("./nowPlaying.css");
+.app {
+    /* padding: 10px; */
+    width: 39.3rem;
+    min-height: 100vh;
+    margin: 0 auto;
+    position: relative;
+    /* overflow-x: hidden; */
+    background: var(--clr-bg);
+}
+

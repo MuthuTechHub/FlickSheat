@@ -1,0 +1,62 @@
+#top-cast {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding:1rem 1rem .5rem ;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 120px;
+    gap: 1.5rem;
+}
+
+.cast-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 1rem;
+    min-height: 10rem;
+    width: 120px;
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--clr-surface);
+    border: 1px solid rgba(74, 74, 74, 0.669);
+    border-radius: var(--radius-lg);
+}
+
+.cast-card img {
+    height: 8.5rem;
+    width: 8.5rem;
+    border-radius: 50%;
+}
+
+.bio {
+    height: 4rem;
+    overflow-y: auto;
+    scrollbar-width: none;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+
+}
+
+.bio h3 {
+    font-size: 1.3rem;
+    color: var(--clr-text);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    width: 100%;
+}
+
+.bio p {
+    font-size: 1rem;
+    color: var(--clr-text-secondary);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    width: 80%;
+}

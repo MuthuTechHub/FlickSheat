@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie page</title>
+    <script src="https://kit.fontawesome.com/ce1c32b752.js" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="./css/style.css" type="text/css">
+</head>
+
+<body data-page="movie">
+    <main class="movie app">
+        <!--------------------- Hero --------------- -->
+        <section id="hero-section" class="hero">
+            <header class="icons">
+                <button><i class="fa-solid fa-arrow-left previous"></i></button>
+                <div class="favorite">
+                   <button> <i class="fa-regular fa-heart add"></i></button>
+                    <!-- <i class="fa-solid fa-heart remov"></i> -->
+                   <button> <i class="fa-solid fa-square-share-nodes"></i></button>
+
+                </div>
+            </header>
+        </section>
+
+        <!--  cast  -->
+        <section class="cast">
+            <div class="text">
+                <h2>Top Cast</h2>
+            </div>
+            <div id="top-cast">
+
+            </div>
+        </section>
+
+        <!-- ----movie-info------ -->
+        <section>
+            <div class="info-section">
+                <div class="info-head">
+                    <h2>Movie Info</h2>
+                </div>
+                <div id="info" class="info-card">
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <section class="button-section">
+        <div class="price">
+            <p>STARTING FROM</p>
+            <h2><i class="fa-solid fa-indian-rupee-sign"></i>180</h2>
+        </div>
+        <button id="M-book-btn" data-id="${id}" class="btn-book"> <i class="fa-solid fa-ticket"> </i> Book Now</button>
+    </section>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+
+</html>

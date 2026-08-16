@@ -1,0 +1,29 @@
+
+.button-section{
+    width: 39.3rem;
+    margin: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    padding:1.5rem 2rem  2.5rem;
+    border-top: 1.5px solid rgba(129, 129, 129, 0.573);
+    background: var(--clr-surface);
+}
+.price{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+}
+.price p{
+    color: var(--clr-text-secondary);
+    font-size: 1.2rem;
+}
+
+.price h2{
+    color: var(--clr-text);
+    font-size: 2rem;
+}

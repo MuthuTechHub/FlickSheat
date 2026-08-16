@@ -1,0 +1,205 @@
+.playing {
+    width: 100%;
+    padding-left: 1rem;
+    background-color: var(--clr-surface);
+    /* margin-top: var(--space-3); */
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 1rem 1.5rem 0;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+}
+
+.playing .icon {
+    color: var(--clr-text);
+    font-size: 3.4rem;
+    background-color: #be06289c;
+    padding: 5px;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+}
+
+.text h2 {
+    font-size: 2.1rem;
+    font-weight: 700;
+    color: var(--clr-text);
+
+}
+
+.playing .text p {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--clr-text);
+
+}
+
+.playing a {
+    align-self: flex-end;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--clr-primary);
+    text-decoration: none;
+}
+
+#now-play-wraper,
+#top-rated-wraper,
+#up-coming {
+    width: 100%;
+    /* height: 300px; */
+    padding: 1rem;
+    /* background-color: var(--clr-surface); */
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+
+
+.movie-card {
+    height: 27rem;
+    position: relative;
+    flex: 0 0 16rem;
+    border-radius: 1.6rem;
+    background: #121212;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+    scroll-snap-align: start;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    /* Smooth hardware-accelerated transition */
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+        box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+        border-color 0.4s ease;
+    will-change: transform, box-shadow;
+}
+
+/* ----------------------- */
+
+/* --- PREMIUM HOVER EFFECT --- */
+.movie-card:hover {
+    /* Subtle lift and scale up */
+    transform: translateY(-8px) scale(1.02);
+
+    /* Soft, deep cinematic glow shadow */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6),
+        0 0 15px rgba(255, 255, 255, 0.05);
+
+    /* Border subtly lights up */
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Image Zoom Effect (Optional but highly recommended for premium look) */
+/* .movie-card .card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+} */
+
+
+/* Text Content smooth fade or slide (Optional) */
+.movie-card .card-details {
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.movie-card:hover .card-details {
+    transform: translateY(-2px);
+    /* Content slightly lifts */
+}
+
+/* --------------------------- */
+.movie-card:hover {
+    transform: scale(1.05);
+}
+
+.movie-card::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, .85)0%,
+            rgba(0, 0, 0, .25)45%,
+            rgba(0, 0, 0, .05)100%);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+
+.movie-card:hover img {
+    transform: scale(1.06);
+}
+
+.movie-card .top {
+    z-index: 2;
+    padding: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.movie-card .top .genre {
+    padding: 0.4rem 0.5rem;
+    font-size: 1.5rem;
+    background-color: rgba(15, 15, 15, 0.548);
+    width: fit-content;
+
+
+}
+
+.movie-card .top .ratting {
+    color: var(--clr-rating);
+    font-size: 1.1rem;
+    font-weight: 500;
+    background-color: rgba(15, 15, 15, 0.548);
+    padding: 0px 5px;
+    border-radius: var(--radius-lg);
+
+    display: flex;
+    align-items: center;
+    border: 0.1px solid rgba(255, 217, 0, 0.349);
+    gap: 5px;
+    height: 20px;
+}
+
+
+.movie-card .bottom {
+    padding: 1.6rem 1.2rem;
+    z-index: 2;
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.movie-card:hover .bottom {
+    transform: translateY(-2px);
+    /* Content slightly lifts */
+}
+
+.movie-card .bottom h2 {
+    color: var(--clr-text);
+    font-size: 2rem;
+
+}
+
+.movie-card .bottom p {
+    color: var(--clr-text-secondary);
+    font-size: 1.3rem;
+}

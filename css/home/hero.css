@@ -1,0 +1,158 @@
+.hero-container {
+    width: 100%;
+    height: 38rem;
+    position: relative;
+    /* top: -54px; */
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.hero-movie-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+            rgba(13, 13, 13, .15) 0%,
+            rgba(13, 13, 13, .35) 40%,
+            rgba(13, 13, 13, .95) 100%);
+    z-index: 1;
+}
+
+.hero-movie-card {
+
+    height: 100%;
+    min-width: 100%;
+    position: relative;
+    display: flex;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    scroll-snap-align: center;
+
+}
+
+.card-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: flex-end;
+    gap: 1rem;
+    z-index: 9;
+
+
+}
+
+.trending-tag {
+    display: inline-block;
+    color: var(--clr-text);
+    background-color: var(--clr-primary);
+    padding: 0.3rem 0.8rem;
+    font-size: 1rem;
+    letter-spacing:
+        0.2em;
+    font-weight: 600;
+    border-radius: 20px;
+}
+
+.movie-title {
+    color: var(--clr-text);
+    font-size: 3.3rem;
+    font-weight: 700;
+    line-height: 1.1;
+    /* max-width: 70%; */
+    max-lines: 2;
+}
+
+.movie-desc {
+    color: var(--clr-text-secondary);
+    font-size: 1.5rem;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-top: 0.4rem;
+
+}
+
+.movie-meta {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    margin-top: 0.8rem;
+}
+
+.star {
+    color: var(--clr-rating);
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.duration {
+    color: var(--clr-text-secondary);
+    font-weight: 600;
+    font-size: 1.4rem;
+}
+
+.genre_tags {
+    display: flex;
+    gap: 1rem;
+}
+
+.genre {
+    background-color: rgba(98, 98, 98, 0.654);
+    color: var(--clr-text);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    letter-spacing: 1.2px;
+}
+
+.buttons {
+    display: flex;
+    gap: 1.6rem;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.btn-book {
+    width: 21rem;
+    height: var(--btn-h);
+    background-color: var(--clr-primary);
+    border: none;
+    color: var(--clr-text);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    font-size: 1.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+}
+
+
+.btn-book:hover {
+    transform: scale(1.05);
+}
+
+/* Click pannumpothu (Active) smooth-ah bounce aagum */
+.btn-book:active {
+    transform: scale(0.95);
+}
+
+
+.btn-trailer {
+    width: 14rem;
+    height: var(--btn-h);
+    background-color: rgba(81, 81, 81, 0.682);
+    border: none;
+    color: var(--clr-text);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow);
+    font-size: 1.8rem;
+    font-weight: 600;
+}

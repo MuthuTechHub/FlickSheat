@@ -1,0 +1,12 @@
+@import url("./Movie_hero.css");
+@import url("./cast.css");
+@import url("./info.css");
+@import url("./book_btn.css");
+
+
+.movie{
+    padding-bottom: 9rem;
+    height: 100vh;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
