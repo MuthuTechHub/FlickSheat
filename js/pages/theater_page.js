@@ -18,9 +18,15 @@ export async function theater() {
         console.log(error)
     }
     theaterCard();
-    const theater_cnt = id("theater-cnt");
 
+
+    let theaterID, time;
+
+    const theater_cnt = id("theater-cnt");
+    const proceed_btn = id("proceed-btn")
+    proceed_btn.disabled = true;
     theater_cnt.addEventListener('click', e => {
+        let button;
         const card = e.target.closest('.theater-card');
         if (!card) return;
         // -------remove class------------
@@ -28,21 +34,45 @@ export async function theater() {
         if (unSelectCard) {
             unSelectCard.classList.remove('selected-theater');
         }
-
         // -------add class------------
         card.classList.add('selected-theater');
-        const button = e.target.closest('button');
+        theaterID = card.dataset.theaterId;
 
-        if (!button) return;
 
+        button = e.target.closest('button');
+        // -------remove class------------
         const unselectTime = Class('.selected-time')
         if (unselectTime) {
             unselectTime.classList.remove('selected-time')
         }
-        button.classList.add('selected-time')
-
-
+        if (button) {
+            // -------add class------------
+            button.classList.add('selected-time')
+            time = button.dataset.time
+        }
+        else {
+            // -------remove class------------
+            const unselectTime = Class('.selected-time')
+            if (unselectTime) {
+                unselectTime.classList.remove('selected-time')
+            }
+        }
+        if (theaterID && time) {
+            proceed_btn.classList.add('active-btn')
+            proceed_btn.disabled = false;
+        } else {
+            proceed_btn.disabled = true;
+        }
 
     })
 
+    proceed_btn.addEventListener('click', (e) => {
+
+        console.log(theaterID, time)
+        if (!theaterID && !time) return;
+        let sTime=encodeURIComponent(time);
+        console.log(`seats.html?id=${theaterID}&time=${sTime}`)
+        // window.location.href=`seats.html?id=${theaterID}&time=${sTime}`
+
+    })
 }

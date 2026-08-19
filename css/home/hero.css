@@ -139,7 +139,6 @@
     transform: scale(1.05);
 }
 
-/* Click pannumpothu (Active) smooth-ah bounce aagum */
 .btn-book:active {
     transform: scale(0.95);
 }

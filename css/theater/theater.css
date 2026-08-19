@@ -1,6 +1,8 @@
 @import url("./theater_hero.css");
 
 @import url("./theaater-card.css");
+@import url("./btn.css");
+
 
 .theater{
     padding: 1rem;
