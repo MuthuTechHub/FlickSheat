@@ -44,6 +44,7 @@ export async function theater() {
         const unselectTime = Class('.selected-time')
         if (unselectTime) {
             unselectTime.classList.remove('selected-time')
+            time = null;
         }
         if (button) {
             // -------add class------------
@@ -55,24 +56,25 @@ export async function theater() {
             const unselectTime = Class('.selected-time')
             if (unselectTime) {
                 unselectTime.classList.remove('selected-time')
+                time = null;
             }
         }
         if (theaterID && time) {
             proceed_btn.classList.add('active-btn')
+
             proceed_btn.disabled = false;
         } else {
             proceed_btn.disabled = true;
+            proceed_btn.classList.remove('active-btn')
         }
-
     })
 
-    proceed_btn.addEventListener('click', (e) => {
+    proceed_btn.addEventListener('click', e => {
 
         console.log(theaterID, time)
-        if (!theaterID && !time) return;
-        let sTime=encodeURIComponent(time);
+        if (!theaterID || !time) return;
+        let sTime = encodeURIComponent(time);
         console.log(`seats.html?id=${theaterID}&time=${sTime}`)
-        // window.location.href=`seats.html?id=${theaterID}&time=${sTime}`
-
-    })
+        window.location.href = `../../seats.html?mId=${selct_id}&Tid=${theaterID}&time=${sTime}`
+    });
 }

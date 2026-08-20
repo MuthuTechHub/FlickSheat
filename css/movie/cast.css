@@ -25,8 +25,9 @@
 }
 
 .cast-card img {
-    height: 8.5rem;
+    height: 8.5em;
     width: 8.5rem;
+    object-fit: cover;
     border-radius: 50%;
 }
 
